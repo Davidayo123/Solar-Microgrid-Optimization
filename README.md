@@ -1,4 +1,4 @@
-# ☀️ Urban Solar Microgrid Optimization: Ikeja, Lagos
+# Urban Solar Microgrid Optimization: Ikeja, Lagos
 
 !\[Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 !\[GeoPandas](https://img.shields.io/badge/GeoPandas-Spatial\_Analysis-green)
@@ -40,4 +40,5 @@ The next phase of this architecture involves moving from supply mapping to deman
 
 **David**
 *Data Scientist and Machine learning Engineer*
+
 
